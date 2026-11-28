@@ -6,9 +6,11 @@
 #include <wx/utils.h>
 #include <sqlite3.h>
 
-class MainFrame : public wxFrame {
+class MainFrame : public wxFrame 
+{
 public:
-    MainFrame() : wxFrame(nullptr, wxID_ANY, "Music DB Search", wxDefaultPosition, wxSize(900, 500)) {
+    MainFrame() : wxFrame(nullptr, wxID_ANY, "Music DB Search", wxDefaultPosition, wxSize(900, 500)) 
+    {
         wxPanel* panel = new wxPanel(this);
         wxBoxSizer* mainSizer = new wxBoxSizer(wxVERTICAL);
 
@@ -66,11 +68,13 @@ private:
     wxGrid* m_grid = nullptr;
     std::vector<wxString> m_rowPaths; // Parallel vector holding MPD-relative paths
 
-    void OnSearch(wxCommandEvent&) {
+    void OnSearch(wxCommandEvent&) 
+    {
         RunSearch(m_searchBox->GetValue());
     }
 
-    void RunSearch(const wxString& keyword) {
+    void RunSearch(const wxString& keyword) 
+    {
         if (!m_db) return;
 
         if (m_grid->GetNumberRows() > 0) m_grid->DeleteRows(0, m_grid->GetNumberRows());
@@ -92,7 +96,8 @@ private:
         }
 
         std::string pattern;
-        if (!keyword.IsEmpty()) {
+        if (!keyword.IsEmpty()) 
+        {
             pattern = "%" + std::string(keyword.utf8_string()) + "%";
             sqlite3_bind_text(stmt, 1, pattern.c_str(), -1, SQLITE_STATIC);
         }
@@ -100,18 +105,21 @@ private:
         // Create visible columns (skip index 0 which is 'file')
         int totalCols = sqlite3_column_count(stmt);
         m_grid->AppendCols(totalCols - 1);
-        for (int c = 1; c < totalCols; ++c) {
+        for (int c = 1; c < totalCols; ++c) 
+        {
             const char* colName = sqlite3_column_name(stmt, c);
             m_grid->SetColLabelValue(c - 1, wxString::FromUTF8(colName ? colName : ""));
         }
 
         int row = 0;
-        while (sqlite3_step(stmt) == SQLITE_ROW) {
+        while (sqlite3_step(stmt) == SQLITE_ROW) 
+        {
             const unsigned char* rawPath = sqlite3_column_text(stmt, 0);
             m_rowPaths.push_back(wxString::FromUTF8(rawPath ? reinterpret_cast<const char*>(rawPath) : ""));
 
             m_grid->AppendRows(1);
-            for (int c = 1; c < totalCols; ++c) {
+            for (int c = 1; c < totalCols; ++c) 
+            {
                 const unsigned char* text = sqlite3_column_text(stmt, c);
                 m_grid->SetCellValue(row, c - 1, wxString::FromUTF8(text ? reinterpret_cast<const char*>(text) : ""));
             }
@@ -124,7 +132,8 @@ private:
         SetStatusText(wxString::Format("Loaded %d cash", row));
     }
 
-    void OnRowDoubleClick(wxGridEvent& event) {
+    void OnRowDoubleClick(wxGridEvent& event) 
+    {
         int row = event.GetRow();
         if (row < 0 || row >= static_cast<int>(m_rowPaths.size())) return;
 
@@ -138,19 +147,24 @@ private:
         // Append to MPD queue and start playing it (or use `mpc insert` to play next)
         wxArrayString output, errors;
         long rc = wxExecute(wxString::Format("mpc add \"%s\"", escaped), output, errors, wxEXEC_SYNC);
-        if (rc == 0) {
+        if (rc == 0) 
+        {
             // Play the newly added track (last item in current MPD playlist)
             wxExecute("mpc play $(mpc playlist | wc -l)", output, errors, wxEXEC_SYNC);
             SetStatusText("Queued & playing: " + trackPath);
-        } else {
+        } 
+        else 
+        {
             SetStatusText("MPD error: " + (errors.IsEmpty() ? wxString("mpc failed") : errors[0]));
         }
     }
 };
 
-class MyApp : public wxApp {
+class MyApp : public wxApp 
+{
 public:
-    bool OnInit() override {
+    bool OnInit() override 
+    {
         MainFrame* frame = new MainFrame();
         frame->Show(true);
         return true;
