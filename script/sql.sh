@@ -1,4 +1,4 @@
 #!/usr/bin/bash
 
 SQL=$1
-sqlite3 ~/db/music.db "$SQL"
+sqlite3 -list -noheader ~/db/music.db "$SQL"
