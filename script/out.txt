@@ -1,0 +1,514 @@
+todo (color) ...
+SELECT format('\x1B[32m%s, %s, %s, %0d.%02d, %s, %s', artist, year, album, disc, track, title, file) FROM cash WHERE location=='albums' and (artist == 'Pink Floyd') ORDER BY artist, year, album, disc, track, title;
+\x1B[32mPink Floyd, 1966, Tonite Let's All Make Love in London, 0.01, Interstellar Overdrive [Full Length Version], albums/Pink Floyd/1966 - Tonite Let's All Make Love in London/01. Interstellar Overdrive [Full Length Version].mp3
+\x1B[32mPink Floyd, 1966, Tonite Let's All Make Love in London, 0.02, Nick's Boogie, albums/Pink Floyd/1966 - Tonite Let's All Make Love in London/02. Nick's Boogie.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.01, Astronomy Domine, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.01. Astronomy Domine.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.02, Lucifer Sam, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.02. Lucifer Sam.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.03, Matilda Mother, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.03. Matilda Mother.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.04, Flaming, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.04. Flaming.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.05, Pow R. Toc H., albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.05. Pow R. Toc H..flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.06, Take up Thy Stethoscope and Walk, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.06. Take up Thy Stethoscope and Walk.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.07, Interstellar Overdrive, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.07. Interstellar Overdrive.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.08, The Gnome, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.08. The Gnome.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.09, Chapter 24, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.09. Chapter 24.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.10, The Scarecrow, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.10. The Scarecrow.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 1.11, Bike, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/1.11. Bike.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.01, Astronomy Domine, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.01. Astronomy Domine.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.02, Lucifer Sam, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.02. Lucifer Sam.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.03, Matilda Mother, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.03. Matilda Mother.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.04, Flaming, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.04. Flaming.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.05, Pow R. Toc H., albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.05. Pow R. Toc H..flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.06, Take up Thy Stethoscope and Walk, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.06. Take up Thy Stethoscope and Walk.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.07, Interstellar Overdrive, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.07. Interstellar Overdrive.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.08, The Gnome, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.08. The Gnome.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.09, Chapter 24, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.09. Chapter 24.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.10, The Scarecrow, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.10. The Scarecrow.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 2.11, Bike, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/2.11. Bike.flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.01, Arnold Layne (Mono Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.01. Arnold Layne (Mono Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.02, Candy and a Currant Bun (Mono Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.02. Candy and a Currant Bun (Mono Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.03, See Emily Play (Mono Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.03. See Emily Play (Mono Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.04, Apples and Oranges (Mono Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.04. Apples and Oranges (Mono Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.05, Paintbox (Mono Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.05. Paintbox (Mono Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.06, Interstellar Overdrive (Take 2 French Edit), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.06. Interstellar Overdrive (Take 2 French Edit).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.07, Apples and Oranges (Stereo Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.07. Apples and Oranges (Stereo Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.08, Matilda Mother (Alternative Version), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.08. Matilda Mother (Alternative Version).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn, 3.09, Interstellar Overdrive (Take 6), albums/Pink Floyd/1967 - The Piper at the Gates of Dawn/3.09. Interstellar Overdrive (Take 6).flac
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.01, Astronomy Domine, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/01. Astronomy Domine.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.02, Lucifer Sam, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/02. Lucifer Sam.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.03, Matilda Mother, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/03. Matilda Mother.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.04, Flaming, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/04. Flaming.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.05, Pow R. Toc H., albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/05. Pow R. Toc H..mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.06, Take up Thy Stethoscope and Walk, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/06. Take up Thy Stethoscope and Walk.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.07, Interstellar Overdrive, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/07. Interstellar Overdrive.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.08, The Gnome, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/08. The Gnome.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.09, Chapter 24, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/09. Chapter 24.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.10, Scarecrow, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/10. Scarecrow.mp3
+\x1B[32mPink Floyd, 1967, The Piper at the Gates of Dawn (UK), 0.11, Bike, albums/Pink Floyd/1967 - The Piper at the Gates of Dawn (UK)/11. Bike.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.01, Let There Be More Light, albums/Pink Floyd/1968 - Saucerful of Secrets/01. Let There Be More Light.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.02, Remember a Day, albums/Pink Floyd/1968 - Saucerful of Secrets/02. Remember a Day.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.03, Set the Controls for the Heart of the Sun, albums/Pink Floyd/1968 - Saucerful of Secrets/03. Set the Controls for the Heart of the Sun.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.04, Corporal Clegg, albums/Pink Floyd/1968 - Saucerful of Secrets/04. Corporal Clegg.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.05, A Saucerful of Secrets, albums/Pink Floyd/1968 - Saucerful of Secrets/05. A Saucerful of Secrets.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.06, See-Saw, albums/Pink Floyd/1968 - Saucerful of Secrets/06. See-Saw.mp3
+\x1B[32mPink Floyd, 1968, Saucerful of Secrets, 0.07, Jugband Blues, albums/Pink Floyd/1968 - Saucerful of Secrets/07. Jugband Blues.mp3
+\x1B[32mPink Floyd, 1969, More, 0.01, Cirrus Minor, albums/Pink Floyd/1969 - More/01. Cirrus Minor.mp3
+\x1B[32mPink Floyd, 1969, More, 0.02, The Nile Song, albums/Pink Floyd/1969 - More/02. The Nile Song.mp3
+\x1B[32mPink Floyd, 1969, More, 0.03, Crying Song, albums/Pink Floyd/1969 - More/03. Crying Song.mp3
+\x1B[32mPink Floyd, 1969, More, 0.04, Up the Khyber, albums/Pink Floyd/1969 - More/04. Up the Khyber.mp3
+\x1B[32mPink Floyd, 1969, More, 0.05, Green Is the Colour, albums/Pink Floyd/1969 - More/05. Green Is the Colour.mp3
+\x1B[32mPink Floyd, 1969, More, 0.06, Cymbaline, albums/Pink Floyd/1969 - More/06. Cymbaline.mp3
+\x1B[32mPink Floyd, 1969, More, 0.07, Party Sequence, albums/Pink Floyd/1969 - More/07. Party Sequence.mp3
+\x1B[32mPink Floyd, 1969, More, 0.08, Main Theme, albums/Pink Floyd/1969 - More/08. Main Theme.mp3
+\x1B[32mPink Floyd, 1969, More, 0.09, Ibiza Bar, albums/Pink Floyd/1969 - More/09. Ibiza Bar.mp3
+\x1B[32mPink Floyd, 1969, More, 0.10, More Blues, albums/Pink Floyd/1969 - More/10. More Blues.mp3
+\x1B[32mPink Floyd, 1969, More, 0.11, Quicksilver, albums/Pink Floyd/1969 - More/11. Quicksilver.mp3
+\x1B[32mPink Floyd, 1969, More, 0.12, A Spanish Piece, albums/Pink Floyd/1969 - More/12. A Spanish Piece.mp3
+\x1B[32mPink Floyd, 1969, More, 0.13, Dramatic Theme, albums/Pink Floyd/1969 - More/13. Dramatic Theme.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 1.01, Astronomy Domine, albums/Pink Floyd/1969 - Ummagumma/1.01. Astronomy Domine.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 1.02, Careful with That Axe, Eugene, albums/Pink Floyd/1969 - Ummagumma/1.02. Careful with That Axe, Eugene.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 1.03, Set the Controls for the Heart of the Sun, albums/Pink Floyd/1969 - Ummagumma/1.03. Set the Controls for the Heart of the Sun.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 1.04, A Saucerful of Secrets, albums/Pink Floyd/1969 - Ummagumma/1.04. A Saucerful of Secrets.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.01, Sysyphus, Part One, albums/Pink Floyd/1969 - Ummagumma/2.01. Sysyphus, Part One.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.02, Sysyphus, Part Two, albums/Pink Floyd/1969 - Ummagumma/2.02. Sysyphus, Part Two.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.03, Sysyphus, Part Three, albums/Pink Floyd/1969 - Ummagumma/2.03. Sysyphus, Part Three.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.04, Sysyphus, Part Four, albums/Pink Floyd/1969 - Ummagumma/2.04. Sysyphus, Part Four.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.05, Grantchester Meadows, albums/Pink Floyd/1969 - Ummagumma/2.05. Grantchester Meadows.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.06, Several Species of Small Furry Animals Gathered Together in a Cave and Grooving with a Pict, albums/Pink Floyd/1969 - Ummagumma/2.06. Several Species of Small Furry Animals Gathered Together in a Cave and Grooving with a Pict.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.07, The Narrow Way, Part I, albums/Pink Floyd/1969 - Ummagumma/2.07. The Narrow Way, Part I.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.08, The Narrow Way, Part II, albums/Pink Floyd/1969 - Ummagumma/2.08. The Narrow Way, Part II.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.09, The Narrow Way, Part III, albums/Pink Floyd/1969 - Ummagumma/2.09. The Narrow Way, Part III.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.10, The Grand Vizier's Garden Party - Entrance, albums/Pink Floyd/1969 - Ummagumma/2.10. The Grand Vizier's Garden Party - Entrance.mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.11, The Grand Vizier's Garden Party - Entertainment), albums/Pink Floyd/1969 - Ummagumma/2.11. The Grand Vizier's Garden Party - Entertainment).mp3
+\x1B[32mPink Floyd, 1969, Ummagumma, 2.12, The Grand Vizier's Garden Party - Exit, albums/Pink Floyd/1969 - Ummagumma/2.12. The Grand Vizier's Garden Party - Exit.mp3
+\x1B[32mPink Floyd, 1970, Atom Heart Mother, 0.01, Atom Heart Mother- Father's Shout-Breast Milky-Mother Fore-Funky Dung-Mind Your Throats Please-Remergence, albums/Pink Floyd/1970 - Atom Heart Mother/01. Atom Heart Mother- Father's Shout-Breast Milky-Mother Fore-Funky Dung-Mind Your Throats Please-Remergence.mp3
+\x1B[32mPink Floyd, 1970, Atom Heart Mother, 0.02, If, albums/Pink Floyd/1970 - Atom Heart Mother/02. If.mp3
+\x1B[32mPink Floyd, 1970, Atom Heart Mother, 0.03, Summer '68, albums/Pink Floyd/1970 - Atom Heart Mother/03. Summer '68.mp3
+\x1B[32mPink Floyd, 1970, Atom Heart Mother, 0.04, Fat Old Sun, albums/Pink Floyd/1970 - Atom Heart Mother/04. Fat Old Sun.mp3
+\x1B[32mPink Floyd, 1970, Atom Heart Mother, 0.05, Alan's Psychedelic Breakfast- Rise and Shine-Sunny Side Up-Morning Glory, albums/Pink Floyd/1970 - Atom Heart Mother/05. Alan's Psychedelic Breakfast- Rise and Shine-Sunny Side Up-Morning Glory.mp3
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.01, Heart Beat, Pig Meat (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.01. Heart Beat, Pig Meat (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.02, Heart Beat, Pig Meat (Film Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.02. Heart Beat, Pig Meat (Film Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.03, Crumbling Land (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.03. Crumbling Land (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.04, Crumbling Land (Fast Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.04. Crumbling Land (Fast Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.05, Crumbling Land (Extended Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.05. Crumbling Land (Extended Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.06, Crumbling Land (Film Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.06. Crumbling Land (Film Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.07, Crumbling Land (Rock Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.07. Crumbling Land (Rock Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.08, Come in Number 51, Your Time Is up (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.08. Come in Number 51, Your Time Is up (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.09, Come in Number 51, Your Time Is up (Film Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.09. Come in Number 51, Your Time Is up (Film Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.10, The Violent Sequence, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.10. The Violent Sequence.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.11, Love Scene 2 (Vibes), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.11. Love Scene 2 (Vibes).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.12, Unknown Song (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.12. Unknown Song (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.13, Unknown Song (Rough Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.13. Unknown Song (Rough Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.14, Unknown Song (Early Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.14. Unknown Song (Early Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.15, Unknown Song (Alternate Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.15. Unknown Song (Alternate Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 1.16, Moonhead (Bbc-tv 07.69, Documentary on the Lunar Landing, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/1.16. Moonhead (Bbc-tv 07.69, Documentary on the Lunar Landing.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.01, Country Song (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.01. Country Song (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.02, Country Song (Alternate Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.02. Country Song (Alternate Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.03, Country Song (Humming Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.03. Country Song (Humming Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.04, Country Song (Instrumental), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.04. Country Song (Instrumental).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.05, Love Scene 6 (Soundtrack Ver, Blues), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.05. Love Scene 6 (Soundtrack Ver, Blues).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.06, Love Scene 6 (Alternate Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.06. Love Scene 6 (Alternate Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.07, Love Scene 4 (Soundtrack Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.07. Love Scene 4 (Soundtrack Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.08, Love Scene 4 (Piano-vibes Mix), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.08. Love Scene 4 (Piano-vibes Mix).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.09, Oenone (Final Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.09. Oenone (Final Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.10, Oenone (Early Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.10. Oenone (Early Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.11, Oenone (Extended Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.11. Oenone (Extended Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.12, Oenone (Short Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.12. Oenone (Short Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.13, Oenone (Alternate Ver), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.13. Oenone (Alternate Ver).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.14, Fingal's Cave, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.14. Fingal's Cave.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.15, Main Theme (The Committee Soundtrack, 05.68), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.15. Main Theme (The Committee Soundtrack, 05.68).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 2.16, Zappa-set the Controls (All My Loving- Uk Tv, 08.18.68), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/2.16. Zappa-set the Controls (All My Loving- Uk Tv, 08.18.68).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.01, Heart Beat, Pig Meat, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.01. Heart Beat, Pig Meat.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.02, Brother Mary, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.02. Brother Mary.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.03, Dark Star (Excerpt), albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.03. Dark Star (Excerpt).flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.04, Crumbling Land, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.04. Crumbling Land.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.05, Tennessee Waltz, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.05. Tennessee Waltz.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.06, Sugar Babe, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.06. Sugar Babe.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.07, Love Scene, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.07. Love Scene.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.08, I Wish I Was a Single Girl Again, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.08. I Wish I Was a Single Girl Again.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.09, Mickey's Tune, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.09. Mickey's Tune.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.10, Dance of Death, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.10. Dance of Death.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 3.11, Come in Number 51, Your Time Is Up, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/3.11. Come in Number 51, Your Time Is Up.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.01, Love Scene Improvisations Version 1, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.01. Love Scene Improvisations Version 1.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.02, Love Scene Improvisations Version 2, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.02. Love Scene Improvisations Version 2.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.03, Love Scene Improvisations Version 3, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.03. Love Scene Improvisations Version 3.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.04, Love Scene Improvisations Version 4, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.04. Love Scene Improvisations Version 4.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.05, Country Song, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.05. Country Song.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.06, Unknown Song, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.06. Unknown Song.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.07, Love Scene Version 6, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.07. Love Scene Version 6.flac
+\x1B[32mPink Floyd, 1970, The Ultimate Zabriskie Point, 4.08, Love Scene Version 4, albums/Pink Floyd/1970 - The Ultimate Zabriskie Point/4.08. Love Scene Version 4.flac
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.01, Heart Beat, Pig Meat, albums/Pink Floyd/1970 - Zabriskie Point/01. Heart Beat, Pig Meat.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.02, Come in Number 51, Your Time Is Up, albums/Pink Floyd/1970 - Zabriskie Point/02. Come in Number 51, Your Time Is Up.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.03, Crumbling Land, albums/Pink Floyd/1970 - Zabriskie Point/03. Crumbling Land.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.04, Love Scene Version 4, albums/Pink Floyd/1970 - Zabriskie Point/04. Love Scene Version 4.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.05, Love Scene Version 6, albums/Pink Floyd/1970 - Zabriskie Point/05. Love Scene Version 6.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.06, Unknown Song, albums/Pink Floyd/1970 - Zabriskie Point/06. Unknown Song.mp3
+\x1B[32mPink Floyd, 1970, Zabriskie Point, 0.07, Country Song, albums/Pink Floyd/1970 - Zabriskie Point/07. Country Song.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.01, One of These Days, albums/Pink Floyd/1971 - Meddle/01. One of These Days.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.02, A Pillow of Winds, albums/Pink Floyd/1971 - Meddle/02. A Pillow of Winds.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.03, Fearless, albums/Pink Floyd/1971 - Meddle/03. Fearless.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.04, San Tropez, albums/Pink Floyd/1971 - Meddle/04. San Tropez.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.05, Seamus, albums/Pink Floyd/1971 - Meddle/05. Seamus.mp3
+\x1B[32mPink Floyd, 1971, Meddle, 0.06, Echoes, albums/Pink Floyd/1971 - Meddle/06. Echoes.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.01, Arnold Layne, albums/Pink Floyd/1971 - Relics/01. Arnold Layne.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.02, Interstellar Overdrive, albums/Pink Floyd/1971 - Relics/02. Interstellar Overdrive.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.03, See Emily Play, albums/Pink Floyd/1971 - Relics/03. See Emily Play.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.04, Remember a Day, albums/Pink Floyd/1971 - Relics/04. Remember a Day.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.05, Paintbox, albums/Pink Floyd/1971 - Relics/05. Paintbox.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.06, Julia Dream, albums/Pink Floyd/1971 - Relics/06. Julia Dream.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.07, Careful with That Axe, Eugene, albums/Pink Floyd/1971 - Relics/07. Careful with That Axe, Eugene.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.08, Cirrus Minor, albums/Pink Floyd/1971 - Relics/08. Cirrus Minor.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.09, The Nile Song, albums/Pink Floyd/1971 - Relics/09. The Nile Song.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.10, Biding My Time, albums/Pink Floyd/1971 - Relics/10. Biding My Time.mp3
+\x1B[32mPink Floyd, 1971, Relics, 0.11, Bike, albums/Pink Floyd/1971 - Relics/11. Bike.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.01, Obscured by Clouds, albums/Pink Floyd/1972 - Obscured by Clouds/01. Obscured by Clouds.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.02, When You're In, albums/Pink Floyd/1972 - Obscured by Clouds/02. When You're In.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.03, Burning Bridges, albums/Pink Floyd/1972 - Obscured by Clouds/03. Burning Bridges.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.04, The Gold It's in The..., albums/Pink Floyd/1972 - Obscured by Clouds/04. The Gold It's in The....mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.05, Wot's... Uh the Deal, albums/Pink Floyd/1972 - Obscured by Clouds/05. Wot's... Uh the Deal.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.06, Mudmen, albums/Pink Floyd/1972 - Obscured by Clouds/06. Mudmen.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.07, Childhood's End, albums/Pink Floyd/1972 - Obscured by Clouds/07. Childhood's End.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.08, Free Four, albums/Pink Floyd/1972 - Obscured by Clouds/08. Free Four.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.09, Stay, albums/Pink Floyd/1972 - Obscured by Clouds/09. Stay.mp3
+\x1B[32mPink Floyd, 1972, Obscured by Clouds, 0.10, Absolutely Curtains, albums/Pink Floyd/1972 - Obscured by Clouds/10. Absolutely Curtains.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.01, Speak to Me-Breathe, albums/Pink Floyd/1973 - Dark Side of the Moon/01. Speak to Me-Breathe.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.02, On the Run, albums/Pink Floyd/1973 - Dark Side of the Moon/02. On the Run.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.03, Time, albums/Pink Floyd/1973 - Dark Side of the Moon/03. Time.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.04, The Great Gig in the Sky, albums/Pink Floyd/1973 - Dark Side of the Moon/04. The Great Gig in the Sky.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.05, Money, albums/Pink Floyd/1973 - Dark Side of the Moon/05. Money.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.06, Us and Them, albums/Pink Floyd/1973 - Dark Side of the Moon/06. Us and Them.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.07, Any Colour You Like, albums/Pink Floyd/1973 - Dark Side of the Moon/07. Any Colour You Like.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.08, Brain Damage, albums/Pink Floyd/1973 - Dark Side of the Moon/08. Brain Damage.mp3
+\x1B[32mPink Floyd, 1973, Dark Side of the Moon, 0.09, Eclipse, albums/Pink Floyd/1973 - Dark Side of the Moon/09. Eclipse.mp3
+\x1B[32mPink Floyd, 1975, Wish You Were Here, 0.01, Shine on You Crazy Diamond (Part One), albums/Pink Floyd/1975 - Wish You Were Here/01. Shine on You Crazy Diamond (Part One).mp3
+\x1B[32mPink Floyd, 1975, Wish You Were Here, 0.02, Welcome to the Machine, albums/Pink Floyd/1975 - Wish You Were Here/02. Welcome to the Machine.mp3
+\x1B[32mPink Floyd, 1975, Wish You Were Here, 0.03, Have a Cigar, albums/Pink Floyd/1975 - Wish You Were Here/03. Have a Cigar.mp3
+\x1B[32mPink Floyd, 1975, Wish You Were Here, 0.04, Wish You Were Here, albums/Pink Floyd/1975 - Wish You Were Here/04. Wish You Were Here.mp3
+\x1B[32mPink Floyd, 1975, Wish You Were Here, 0.05, Shine on You Crazy Diamond (Part Two), albums/Pink Floyd/1975 - Wish You Were Here/05. Shine on You Crazy Diamond (Part Two).mp3
+\x1B[32mPink Floyd, 1977, Animals, 0.01, Pigs on the Wing 1, albums/Pink Floyd/1977 - Animals/01. Pigs on the Wing 1.mp3
+\x1B[32mPink Floyd, 1977, Animals, 0.02, Dogs, albums/Pink Floyd/1977 - Animals/02. Dogs.mp3
+\x1B[32mPink Floyd, 1977, Animals, 0.03, Pigs (Three Different Ones), albums/Pink Floyd/1977 - Animals/03. Pigs (Three Different Ones).mp3
+\x1B[32mPink Floyd, 1977, Animals, 0.04, Sheep, albums/Pink Floyd/1977 - Animals/04. Sheep.mp3
+\x1B[32mPink Floyd, 1977, Animals, 0.05, Pigs on the Wing 2, albums/Pink Floyd/1977 - Animals/05. Pigs on the Wing 2.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.01, In the Flesh, albums/Pink Floyd/1979 - The Wall/1.01. In the Flesh.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.02, The Thin Ice, albums/Pink Floyd/1979 - The Wall/1.02. The Thin Ice.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.03, Another Brick in the Wall Part 1, albums/Pink Floyd/1979 - The Wall/1.03. Another Brick in the Wall Part 1.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.04, The Happiest Days of Our Lives, albums/Pink Floyd/1979 - The Wall/1.04. The Happiest Days of Our Lives.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.05, Another Brick in the Wall Part 2, albums/Pink Floyd/1979 - The Wall/1.05. Another Brick in the Wall Part 2.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.06, Mother, albums/Pink Floyd/1979 - The Wall/1.06. Mother.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.07, Goodbye Blue Sky, albums/Pink Floyd/1979 - The Wall/1.07. Goodbye Blue Sky.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.08, Empty Spaces, albums/Pink Floyd/1979 - The Wall/1.08. Empty Spaces.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.09, Young Lust, albums/Pink Floyd/1979 - The Wall/1.09. Young Lust.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.10, One of My Turns, albums/Pink Floyd/1979 - The Wall/1.10. One of My Turns.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.11, Don't Leave Me Now, albums/Pink Floyd/1979 - The Wall/1.11. Don't Leave Me Now.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.12, Another Brick in the Wall Part 3, albums/Pink Floyd/1979 - The Wall/1.12. Another Brick in the Wall Part 3.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 1.13, Goodbye Cruel World, albums/Pink Floyd/1979 - The Wall/1.13. Goodbye Cruel World.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.01, Hey You, albums/Pink Floyd/1979 - The Wall/2.01. Hey You.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.02, Is There Anybody out There, albums/Pink Floyd/1979 - The Wall/2.02. Is There Anybody out There.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.03, Nobody Home, albums/Pink Floyd/1979 - The Wall/2.03. Nobody Home.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.04, Vera, albums/Pink Floyd/1979 - The Wall/2.04. Vera.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.05, Bring the Boys Back Home, albums/Pink Floyd/1979 - The Wall/2.05. Bring the Boys Back Home.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.06, Comfortably Numb, albums/Pink Floyd/1979 - The Wall/2.06. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.07, The Show Must Go On, albums/Pink Floyd/1979 - The Wall/2.07. The Show Must Go On.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.08, In the Flesh, albums/Pink Floyd/1979 - The Wall/2.08. In the Flesh.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.09, Run Like Hell, albums/Pink Floyd/1979 - The Wall/2.09. Run Like Hell.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.10, Waiting for the Worms, albums/Pink Floyd/1979 - The Wall/2.10. Waiting for the Worms.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.11, Stop, albums/Pink Floyd/1979 - The Wall/2.11. Stop.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.12, The Trial, albums/Pink Floyd/1979 - The Wall/2.12. The Trial.mp3
+\x1B[32mPink Floyd, 1979, The Wall, 2.13, Outside the Wall, albums/Pink Floyd/1979 - The Wall/2.13. Outside the Wall.mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.01, One of These Days, albums/Pink Floyd/1981 - A Collection of Great Dance Songs/01. One of These Days.mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.02, Money (Remake), albums/Pink Floyd/1981 - A Collection of Great Dance Songs/02. Money (Remake).mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.03, Sheep, albums/Pink Floyd/1981 - A Collection of Great Dance Songs/03. Sheep.mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.04, Shine on You Crazy Diamond (Edit), albums/Pink Floyd/1981 - A Collection of Great Dance Songs/04. Shine on You Crazy Diamond (Edit).mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.05, Wish You Were Here, albums/Pink Floyd/1981 - A Collection of Great Dance Songs/05. Wish You Were Here.mp3
+\x1B[32mPink Floyd, 1981, A Collection of Great Dance Songs, 0.06, Another Brick in the Wall (Part 2) (Edit), albums/Pink Floyd/1981 - A Collection of Great Dance Songs/06. Another Brick in the Wall (Part 2) (Edit).mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.01, The Post War Dream, albums/Pink Floyd/1983 - The Final Cut/01. The Post War Dream.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.02, Your Possible Pasts, albums/Pink Floyd/1983 - The Final Cut/02. Your Possible Pasts.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.03, One of the Few, albums/Pink Floyd/1983 - The Final Cut/03. One of the Few.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.04, When the Tigers Broke Free [Bonus Track], albums/Pink Floyd/1983 - The Final Cut/04. When the Tigers Broke Free [Bonus Track].mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.05, The Hero's Return, albums/Pink Floyd/1983 - The Final Cut/05. The Hero's Return.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.06, The Gunner's Dream, albums/Pink Floyd/1983 - The Final Cut/06. The Gunner's Dream.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.07, Paranoid Eyes, albums/Pink Floyd/1983 - The Final Cut/07. Paranoid Eyes.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.08, Get Your Filthy Hands off My Desert, albums/Pink Floyd/1983 - The Final Cut/08. Get Your Filthy Hands off My Desert.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.09, The Fletcher Memorial Home, albums/Pink Floyd/1983 - The Final Cut/09. The Fletcher Memorial Home.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.10, Southampton Dock, albums/Pink Floyd/1983 - The Final Cut/10. Southampton Dock.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.11, The Final Cut, albums/Pink Floyd/1983 - The Final Cut/11. The Final Cut.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.12, Not Now John, albums/Pink Floyd/1983 - The Final Cut/12. Not Now John.mp3
+\x1B[32mPink Floyd, 1983, The Final Cut, 0.13, Two Suns in the Sunset, albums/Pink Floyd/1983 - The Final Cut/13. Two Suns in the Sunset.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.01, One of These Days, albums/Pink Floyd/1983 - Works/01. One of These Days.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.02, Arnold Layne, albums/Pink Floyd/1983 - Works/02. Arnold Layne.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.03, Fearless [Interpolating You'll Never Walk Alone], albums/Pink Floyd/1983 - Works/03. Fearless [Interpolating You'll Never Walk Alone].mp3
+\x1B[32mPink Floyd, 1983, Works, 0.04, Brain Damage, albums/Pink Floyd/1983 - Works/04. Brain Damage.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.05, Eclipse, albums/Pink Floyd/1983 - Works/05. Eclipse.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.06, Set the Controls for the Heart of the Sun, albums/Pink Floyd/1983 - Works/06. Set the Controls for the Heart of the Sun.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.07, See Emily Play, albums/Pink Floyd/1983 - Works/07. See Emily Play.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.08, Several Species of Small Furry Animals Gathered Together in a Cave and Grooving with a Pict, albums/Pink Floyd/1983 - Works/08. Several Species of Small Furry Animals Gathered Together in a Cave and Grooving with a Pict.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.09, Free Four, albums/Pink Floyd/1983 - Works/09. Free Four.mp3
+\x1B[32mPink Floyd, 1983, Works, 0.10, Embryo, albums/Pink Floyd/1983 - Works/10. Embryo.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.01, Signs of Life [Instrumental], albums/Pink Floyd/1987 - A Momentary Lapse of Reason/01. Signs of Life [Instrumental].mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.02, Learning to Fly, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/02. Learning to Fly.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.03, Dogs of War, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/03. Dogs of War.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.04, One Slip, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/04. One Slip.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.05, On the Turning Away, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/05. On the Turning Away.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.06, Yet Another Movie-Round and Around, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/06. Yet Another Movie-Round and Around.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.07, New Machine, Pt. 1, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/07. New Machine, Pt. 1.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.08, Terminal Frost, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/08. Terminal Frost.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.09, New Machine, Pt. 2, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/09. New Machine, Pt. 2.mp3
+\x1B[32mPink Floyd, 1987, A Momentary Lapse of Reason, 0.10, Sorrow, albums/Pink Floyd/1987 - A Momentary Lapse of Reason/10. Sorrow.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.01, Shine on You Crazy Diamond, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.01. Shine on You Crazy Diamond.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.02, Learning to Fly, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.02. Learning to Fly.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.03, Yet Another Movie, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.03. Yet Another Movie.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.04, Round and Around, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.04. Round and Around.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.05, Sorrow, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.05. Sorrow.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.06, The Dogs of War, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.06. The Dogs of War.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 1.07, On the Turning Away, albums/Pink Floyd/1988 - Delicate Sound of Thunder/1.07. On the Turning Away.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.01, One of These Days, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.01. One of These Days.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.02, Time, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.02. Time.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.03, Wish You Were Here, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.03. Wish You Were Here.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.04, Us & Them, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.04. Us & Them.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.05, Money, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.05. Money.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.06, Another Brick in the Wall, Part II, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.06. Another Brick in the Wall, Part II.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.07, Comfortably Numb, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.07. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 1988, Delicate Sound of Thunder, 2.08, Run Like Hell, albums/Pink Floyd/1988 - Delicate Sound of Thunder/2.08. Run Like Hell.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.01, Arnold Layne, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/01. Arnold Layne.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.02, Candy and a Currant Bun, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/02. Candy and a Currant Bun.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.03, See Emily Play, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/03. See Emily Play.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.04, The Scarecrow, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/04. The Scarecrow.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.05, Apples and Oranges, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/05. Apples and Oranges.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.06, Paintbox, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/06. Paintbox.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.07, It Would Be So Nice, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/07. It Would Be So Nice.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.08, Julia Dream, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/08. Julia Dream.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.09, Point Me at the Sky, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/09. Point Me at the Sky.mp3
+\x1B[32mPink Floyd, 1992, The Early Pink Floyd Singles, 0.10, Careful with That Axe, Eugene, albums/Pink Floyd/1992 - The Early Pink Floyd Singles/10. Careful with That Axe, Eugene.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.01, Cluster One, albums/Pink Floyd/1994 - The Division Bell/01. Cluster One.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.02, What Do You Want from Me, albums/Pink Floyd/1994 - The Division Bell/02. What Do You Want from Me.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.03, Poles Apart, albums/Pink Floyd/1994 - The Division Bell/03. Poles Apart.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.04, Marooned, albums/Pink Floyd/1994 - The Division Bell/04. Marooned.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.05, A Great Day for Freedom, albums/Pink Floyd/1994 - The Division Bell/05. A Great Day for Freedom.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.06, Wearing the Inside Out, albums/Pink Floyd/1994 - The Division Bell/06. Wearing the Inside Out.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.07, Take It Back, albums/Pink Floyd/1994 - The Division Bell/07. Take It Back.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.08, Coming Back to Life, albums/Pink Floyd/1994 - The Division Bell/08. Coming Back to Life.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.09, Keep Talking, albums/Pink Floyd/1994 - The Division Bell/09. Keep Talking.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.10, Lost for Words, albums/Pink Floyd/1994 - The Division Bell/10. Lost for Words.mp3
+\x1B[32mPink Floyd, 1994, The Division Bell, 0.11, High Hopes, albums/Pink Floyd/1994 - The Division Bell/11. High Hopes.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.01, Shine on You Crazy Diamond, albums/Pink Floyd/1995 - Pulse/1.01. Shine on You Crazy Diamond.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.02, Astronomy Domine, albums/Pink Floyd/1995 - Pulse/1.02. Astronomy Domine.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.03, What Do You Want from Me, albums/Pink Floyd/1995 - Pulse/1.03. What Do You Want from Me.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.04, Learning to Fly, albums/Pink Floyd/1995 - Pulse/1.04. Learning to Fly.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.05, Keep Talking, albums/Pink Floyd/1995 - Pulse/1.05. Keep Talking.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.06, Coming Back to Life, albums/Pink Floyd/1995 - Pulse/1.06. Coming Back to Life.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.07, Hey You, albums/Pink Floyd/1995 - Pulse/1.07. Hey You.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.08, A Great Day for Freedom, albums/Pink Floyd/1995 - Pulse/1.08. A Great Day for Freedom.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.09, Sorrow, albums/Pink Floyd/1995 - Pulse/1.09. Sorrow.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.10, High Hopes, albums/Pink Floyd/1995 - Pulse/1.10. High Hopes.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 1.11, Another Brick in the Wall (Part Two), albums/Pink Floyd/1995 - Pulse/1.11. Another Brick in the Wall (Part Two).mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.01, Speak to Me, albums/Pink Floyd/1995 - Pulse/2.01. Speak to Me.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.02, Breathe, albums/Pink Floyd/1995 - Pulse/2.02. Breathe.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.03, On the Run, albums/Pink Floyd/1995 - Pulse/2.03. On the Run.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.04, Time, albums/Pink Floyd/1995 - Pulse/2.04. Time.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.05, The Great Gig in the Sky, albums/Pink Floyd/1995 - Pulse/2.05. The Great Gig in the Sky.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.06, Money, albums/Pink Floyd/1995 - Pulse/2.06. Money.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.07, Us and Them, albums/Pink Floyd/1995 - Pulse/2.07. Us and Them.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.08, Any Colour You Like, albums/Pink Floyd/1995 - Pulse/2.08. Any Colour You Like.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.09, Brain Damage, albums/Pink Floyd/1995 - Pulse/2.09. Brain Damage.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.10, Eclipse, albums/Pink Floyd/1995 - Pulse/2.10. Eclipse.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.11, Wish You Were Here, albums/Pink Floyd/1995 - Pulse/2.11. Wish You Were Here.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.12, Comfortably Numb, albums/Pink Floyd/1995 - Pulse/2.12. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 1995, Pulse, 2.13, Run Like Hell, albums/Pink Floyd/1995 - Pulse/2.13. Run Like Hell.mp3
+\x1B[32mPink Floyd, 1998, Star Profile, 0.01, Audio Documentary, albums/Pink Floyd/1998 - Star Profile/01. Audio Documentary.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.01, Master of Ceremonies (Part 1), albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.01. Master of Ceremonies (Part 1).mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.02, In the Flesh, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.02. In the Flesh.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.03, The Thin Ice, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.03. The Thin Ice.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.04, Another Brick in the Wall (Part 1), albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.04. Another Brick in the Wall (Part 1).mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.05, The Happiest Days of Our Lives, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.05. The Happiest Days of Our Lives.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.06, Another Brick in the Wall (Part 2), albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.06. Another Brick in the Wall (Part 2).mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.07, Mother, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.07. Mother.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.08, Goodbye Blue Sky, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.08. Goodbye Blue Sky.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.09, Empty Spaces, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.09. Empty Spaces.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.10, What Shall We Do Now, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.10. What Shall We Do Now.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.11, Young Lust, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.11. Young Lust.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.12, One of My Turns, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.12. One of My Turns.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.13, Don't Leave Me Now, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.13. Don't Leave Me Now.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.14, Another Brick in the Wall (Part 3), albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.14. Another Brick in the Wall (Part 3).mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.15, The Last Few Bricks, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.15. The Last Few Bricks.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 1.16, Goodbye Cruel World, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/1.16. Goodbye Cruel World.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.01, Hey You, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.01. Hey You.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.02, Is There Anybody out There, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.02. Is There Anybody out There.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.03, Nobody Home, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.03. Nobody Home.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.04, Vera, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.04. Vera.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.05, Bring the Boys Back Home, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.05. Bring the Boys Back Home.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.06, Comfortably Numb, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.06. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.07, The Show Must Go On, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.07. The Show Must Go On.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.08, Master of Ceremonies (Part 2), albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.08. Master of Ceremonies (Part 2).mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.09, In the Flesh, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.09. In the Flesh.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.10, Run Like Hell, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.10. Run Like Hell.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.11, Waiting for the Worms, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.11. Waiting for the Worms.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.12, Stop, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.12. Stop.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.13, The Trial, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.13. The Trial.mp3
+\x1B[32mPink Floyd, 2000, Is There Anybody out There the Wall Live 1980–81, 2.14, Outside the Wall, albums/Pink Floyd/2000 - Is There Anybody out There the Wall Live 1980–81/2.14. Outside the Wall.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.01, Astronomy Domine, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.01. Astronomy Domine.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.02, See Emily Play, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.02. See Emily Play.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.03, The Happiest Days of Our Lives, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.03. The Happiest Days of Our Lives.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.04, Another Brick in the Wall (Part 2), albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.04. Another Brick in the Wall (Part 2).mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.05, Echoes, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.05. Echoes.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.06, Hey You, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.06. Hey You.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.07, Marooned, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.07. Marooned.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.08, The Great Gig in the Sky, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.08. The Great Gig in the Sky.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.09, Set the Controls for the Heart of the Sun, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.09. Set the Controls for the Heart of the Sun.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.10, Money, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.10. Money.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.11, Keep Talking, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.11. Keep Talking.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.12, Sheep, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.12. Sheep.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 1.13, Sorrow, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/1.13. Sorrow.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.01, Shine on You Crazy Diamond (Parts 1-7), albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.01. Shine on You Crazy Diamond (Parts 1-7).mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.02, Time, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.02. Time.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.03, The Fletcher Memorial Home, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.03. The Fletcher Memorial Home.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.04, Comfortably Numb, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.04. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.05, When the Tigers Broke Free, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.05. When the Tigers Broke Free.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.06, One of These Days, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.06. One of These Days.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.07, Us and Them, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.07. Us and Them.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.08, Learning to Fly, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.08. Learning to Fly.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.09, Arnold Layne, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.09. Arnold Layne.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.10, Wish You Were Here, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.10. Wish You Were Here.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.11, Jugband Blues, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.11. Jugband Blues.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.12, High Hopes, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.12. High Hopes.mp3
+\x1B[32mPink Floyd, 2001, Echoes - the Best of Pink Floyd, 2.13, Bike, albums/Pink Floyd/2001 - Echoes - the Best of Pink Floyd/2.13. Bike.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.01, Speak to Me, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/01. Speak to Me.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.02, Breathe, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/02. Breathe.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.03, On the Run, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/03. On the Run.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.04, Time, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/04. Time.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.05, The Great Gig in the Sky, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/05. The Great Gig in the Sky.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.06, Money, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/06. Money.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.07, Us and Them, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/07. Us and Them.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.08, Any Colour You Like, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/08. Any Colour You Like.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.09, Brain Damage, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/09. Brain Damage.mp3
+\x1B[32mPink Floyd, 2003, The Dark Side of the Moon (30th Anniversary Edition), 0.10, Eclipse, albums/Pink Floyd/2003 - The Dark Side of the Moon (30th Anniversary Edition)/10. Eclipse.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.01, Intro, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/01. Intro.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.02, Echoes, Part I, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/02. Echoes, Part I.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.03, Interview, Part I, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/03. Interview, Part I.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.04, Careful with That Axe, Eugene, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/04. Careful with That Axe, Eugene.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.05, A Saucerful of Secrets, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/05. A Saucerful of Secrets.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.06, Interview, Part II, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/06. Interview, Part II.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.07, One of These Days, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/07. One of These Days.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.08, Madamoiselle Knobs, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/08. Madamoiselle Knobs.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.09, Interview, Part III, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/09. Interview, Part III.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.10, Set the Controls for the Heart of the Sun, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/10. Set the Controls for the Heart of the Sun.mp3
+\x1B[32mPink Floyd, 2007, Live at Pompeii [Remaster], 0.11, Echoes, Part II, albums/Pink Floyd/2007 - Live at Pompeii [Remaster]/11. Echoes, Part II.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.01, In the Flesh, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.01. In the Flesh.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.02, The Thin Ice, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.02. The Thin Ice.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.03, Another Brick in the Wall, Part 1, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.03. Another Brick in the Wall, Part 1.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.04, The Happiest Days of Our Lives, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.04. The Happiest Days of Our Lives.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.05, Another Brick in the Wall, Part 2, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.05. Another Brick in the Wall, Part 2.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.06, Mother, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.06. Mother.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.07, Goodbye Blue Sky, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.07. Goodbye Blue Sky.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.08, Empty Spaces, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.08. Empty Spaces.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.09, Young Lust, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.09. Young Lust.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.10, One of My Turns, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.10. One of My Turns.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.11, Don't Leave Me Now, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.11. Don't Leave Me Now.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.12, Another Brick in the Wall, Part 3, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.12. Another Brick in the Wall, Part 3.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 1.13, Goodbye Cruel World, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/1.13. Goodbye Cruel World.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.01, Hey You, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.01. Hey You.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.02, Is There Anybody out There, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.02. Is There Anybody out There.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.03, Nobody Home, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.03. Nobody Home.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.04, Vera, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.04. Vera.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.05, Bring the Boys Back Home, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.05. Bring the Boys Back Home.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.06, Comfortably Numb, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.06. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.07, The Show Must Go On, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.07. The Show Must Go On.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.08, In the Flesh!, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.08. In the Flesh!.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.09, Run Like Hell, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.09. Run Like Hell.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.10, Waiting for the Worms, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.10. Waiting for the Worms.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.11, Stop, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.11. Stop.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.12, The Trial, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.12. The Trial.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 2.13, Outside the Wall, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/2.13. Outside the Wall.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.01, Master of Ceremonies, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.01. Master of Ceremonies.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.02, In the Flesh, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.02. In the Flesh.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.03, The Thin Ice, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.03. The Thin Ice.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.04, Another Brick in the Wall, Pt. 1, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.04. Another Brick in the Wall, Pt. 1.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.05, The Happiest Days of Our Lives, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.05. The Happiest Days of Our Lives.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.06, Another Brick in the Wall, Pt. 2, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.06. Another Brick in the Wall, Pt. 2.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.07, Mother, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.07. Mother.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.08, Goodbye Blue Sky, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.08. Goodbye Blue Sky.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.09, Empty Spaces, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.09. Empty Spaces.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.10, What Shall We Do Now, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.10. What Shall We Do Now.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.11, Young Lust, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.11. Young Lust.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.12, One of My Turns, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.12. One of My Turns.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.13, Don't Leave Me Now, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.13. Don't Leave Me Now.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.14, Another Brick in the Wall, Pt. 3, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.14. Another Brick in the Wall, Pt. 3.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.15, The Last Few Bricks, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.15. The Last Few Bricks.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 3.16, Goodbye Cruel World, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/3.16. Goodbye Cruel World.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.01, Hey You, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.01. Hey You.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.02, Is There Anybody out There, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.02. Is There Anybody out There.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.03, Nobody Home, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.03. Nobody Home.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.04, Vera, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.04. Vera.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.05, Bring the Boys Back Home, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.05. Bring the Boys Back Home.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.06, Comfortably Numb, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.06. Comfortably Numb.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.07, The Show Must Go On, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.07. The Show Must Go On.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.08, Mc; Atmos, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.08. Mc; Atmos.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.09, In the Flesh, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.09. In the Flesh.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.10, Run Like Hell, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.10. Run Like Hell.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.11, Waiting for the Worms, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.11. Waiting for the Worms.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.12, Stop, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.12. Stop.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.13, The Trial, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.13. The Trial.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 4.14, Outside the Wall, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/4.14. Outside the Wall.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.01, Prelude (Vera Lynn) - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.01. Prelude (Vera Lynn) - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.02, Another Brick in the Wall, Part 2 - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.02. Another Brick in the Wall, Part 2 - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.03, Mother - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.03. Mother - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.04, Young Lust - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.04. Young Lust - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.05, Another Brick in the Wall, Part 2 - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.05. Another Brick in the Wall, Part 2 - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.06, Empty Spaces - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.06. Empty Spaces - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.07, Mother - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.07. Mother - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.08, Backs to the Wall - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.08. Backs to the Wall - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.09, Don't Leave Me Now - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.09. Don't Leave Me Now - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.10, Goodbye Blue Sky - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.10. Goodbye Blue Sky - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.11, Don't Leave Me Now - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.11. Don't Leave Me Now - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.12, Another Brick in the Wall, Part 3 - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.12. Another Brick in the Wall, Part 3 - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.13, Goodbye Cruel World - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.13. Goodbye Cruel World - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.14, Hey You - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.14. Hey You - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.15, Is There Anybody out There - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.15. Is There Anybody out There - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.16, Vera - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.16. Vera - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.17, Bring the Boys Back Home - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.17. Bring the Boys Back Home - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.18, The Show Must Go on - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.18. The Show Must Go on - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.19, Waiting for the Worms - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.19. Waiting for the Worms - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.20, Run Like Hell - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.20. Run Like Hell - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.21, The Trial - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.21. The Trial - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.22, Outside the Wall - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.22. Outside the Wall - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.23, Prelude (Vera Lynn) - Roger Waters Original Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.23. Prelude (Vera Lynn) - Roger Waters Original Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.24, Another Brick in the Wall, Part 1 - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.24. Another Brick in the Wall, Part 1 - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.25, The Thin Ice - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.25. The Thin Ice - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.26, Goodbye Blue Sky - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.26. Goodbye Blue Sky - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.27, Teacher, Teacher - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.27. Teacher, Teacher - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.28, Another Brick in the Wall, Part 2 - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.28. Another Brick in the Wall, Part 2 - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.29, Empty Spaces - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.29. Empty Spaces - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.30, Young Lust - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.30. Young Lust - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.31, Mother - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.31. Mother - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.32, Don't Leave Me Now - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.32. Don't Leave Me Now - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.33, Sexual Revolution - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.33. Sexual Revolution - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.34, Another Brick in the Wall, Part 3 - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.34. Another Brick in the Wall, Part 3 - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.35, Goodbye Cruel World - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.35. Goodbye Cruel World - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.36, In the Flesh - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.36. In the Flesh - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.37, The Thin Ice - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.37. The Thin Ice - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.38, Another Brick in the Wall, Part 1 - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.38. Another Brick in the Wall, Part 1 - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.39, The Happiest Days of Your Lives - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.39. The Happiest Days of Your Lives - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.40, Another Brick in the Wall, Part 2 - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.40. Another Brick in the Wall, Part 2 - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 5.41, Mother - Band Demo, albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/5.41. Mother - Band Demo.mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.01, Is There Anybody out There (Roger Waters Original Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.01. Is There Anybody out There (Roger Waters Original Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.02, Vera (Roger Waters Original Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.02. Vera (Roger Waters Original Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.03, Bring the Boys Back Home (Roger Waters Original Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.03. Bring the Boys Back Home (Roger Waters Original Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.04, Hey You (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.04. Hey You (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.05, The Doctor (Comfortably Numb - Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.05. The Doctor (Comfortably Numb - Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.06, In the Flesh (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.06. In the Flesh (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.07, Run Like Hell (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.07. Run Like Hell (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.08, Waiting for the Worms (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.08. Waiting for the Worms (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.09, The Trail (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.09. The Trail (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.10, The Show Must Go on (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.10. The Show Must Go on (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.11, Outside the Wall (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.11. Outside the Wall (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.12, The Thin Ice (Reprise - Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.12. The Thin Ice (Reprise - Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.13, Outside the Wall (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.13. Outside the Wall (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.14, It's Never Too Late (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.14. It's Never Too Late (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.15, The Doctor (Comfortably Numb - Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.15. The Doctor (Comfortably Numb - Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.16, One of My Turns (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.16. One of My Turns (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.17, Don't Leave Me Now (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.17. Don't Leave Me Now (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.18, Empty Spaces (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.18. Empty Spaces (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.19, Backs to the Wall (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.19. Backs to the Wall (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.20, Another Brick in the Wall, Part 3 (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.20. Another Brick in the Wall, Part 3 (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.21, Goodbye Cruel World (Band Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.21. Goodbye Cruel World (Band Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.22, Comfortably Numb (David Gilmour Original Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.22. Comfortably Numb (David Gilmour Original Demo).mp3
+\x1B[32mPink Floyd, 2012, The Wall (Immersion Box Set), 6.23, Run Like Hell (David Gilmour Original Demo), albums/Pink Floyd/2012 - The Wall (Immersion Box Set)/6.23. Run Like Hell (David Gilmour Original Demo).mp3

@@ -1,4 +1,5 @@
 #!/bin/bash
+# @info just like fix4mpd.sh except adds # Strip Windows \r
 
 file="$1"
 prefix="$2"
@@ -16,3 +17,12 @@ sed -e 's/\r$//' \
     -e "s|^${escaped_prefix}||" \
     -e 's|\\|/|g' \
     "$file" > "${file%.*}_mpd.${file##*.}"
+
+
+
+# $> ~/bin/fix4mpd.sh "<file_name>.m3u" "H:\mnt\music\"
+
+# input line ...
+# H:\mnt\music\albums\Alice Cooper\1972 - School's Out\01. School's Out.mp3
+# output  line ...
+# albums/Alice Cooper/1972 - School's Out/01. School's Out.mp3

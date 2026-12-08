@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+
+#m3q -n -p "SELECT file FROM cash ORDER BY RANDOM() LIMIT 25;"
+
 DB="${MUSIC_DB:-$HOME/db/music.db}" # Adjust default path to your music.db
 MODE="view"
 OUT_FILE=""

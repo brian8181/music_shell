@@ -37,12 +37,13 @@ fi
 source $HOME/bin/color.sh
 WHERE=$1
 LIMIT=$2
-FMT_GREEN_STR='$(PrintGreen %s)'
-FORMAT="$(PrintGreen %s) $(PrintBright $(PrintWhite :)) $(PrintMagenta %d) $(PrintBright $(PrintWhite -)) $(PrintRed %s) $(PrintBright $(PrintWhite :)) $(PrintBlue %0d.%02d). $(PrintCyan %s) $(PrintBright $(PrintWhite -\>)) $(PrintGrey %s)"
-DEBUG="SELECT format('$FORMAT', artist, year, album, disc, track, title, file) FROM cash WHERE location=='albums' ${WHERE:+" and $WHERE"} ORDER BY artist, year, album, disc, track, title${LIMIT:+" LIMIT $LIMIT"};"
+#FMT_GREEN_STR='$(PrintGreen %s)'
+#FORMAT="$(PrintGreen %s) $(PrintBright $(PrintWhite :)) $(PrintMagenta %d) $(PrintBright $(PrintWhite -)) $(PrintRed %s) $(PrintBright $(PrintWhite :)) $(PrintBlue %0d.%02d). $(PrintCyan %s) $(PrintBright $(PrintWhite -\>)) $(PrintGrey %s)"
+FORMAT="%s, %s, %s, %0d.%02d, %s, %s"
+DEBUG="SELECT format('$FMT_FG_GREEN%s, %s, %s, %0d.%02d, %s, %s', artist, year, album, disc, track, title, file) FROM cash WHERE location=='albums' ${WHERE:+" and $WHERE"} ORDER BY artist, year, album, disc, track, title${LIMIT:+" LIMIT $LIMIT"};"
 echo $DEBUG
 
 # albums only, sorted
-sqlite3 ~/db/music.db "$DEBUG"
+sqlite3 -list -noheader ~/db/music.db "$DEBUG"
 
 
