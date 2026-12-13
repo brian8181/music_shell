@@ -64,27 +64,7 @@ PRINT_INFO "copy all to \"$HOME/bin\" ..."
 cp -v -f "${HOME}"/src/music_shell/script/*.sh "$HOME/bin/" > /dev/null
 cp -v -f "${HOME}"/src/music_shell/utility/*.sh "$HOME/bin/" > /dev/null
 
-# # check for sym links, and delete
-# if [ -h "$HOME/bin/s" ]; then
-#     PRINT_INFO "remove link \"$HOME/bin/s\" ..."
-#     rm -v "$HOME/bin/s"
-# fi
-
-# # create link
-# PRINT_INFO "create link \"$HOME/bin/s\" ..."
-# ln -s -v "$HOME/bin/search.sh" "$HOME/bin/s"
-
-# if [ -h "$HOME/bin/search" ]; then
-#     PRINT_INFO "remove link \"$HOME/bin/search\" ..."
-#     rm -v "$HOME/bin/search"
-# fi
-
-# if [ -h "$HOME/bin/cpl" ]; then
-#     PRINT_INFO "remove link \"$HOME/bin/cpl\" ..."
-#     rm -v "$HOME/bin/cpl"
-# fi
-
-# # create link
+# create link
 # PRINT_INFO "create link \"$HOME/bin/search\" ..."
 # ln -s -v "$HOME/bin/search.sh" "$HOME/bin/search"
 # PRINT_INFO "create link \"$HOME/bin/cpl\" ..."

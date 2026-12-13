@@ -29,49 +29,72 @@ BEGIN {
     bucket = $1
     year = "----"; num = "--.--"; title = ""; ext = ""
 
-    if (bucket == "albums") {
+    if (bucket == "albums") 
+    {
         artist = $2; album_dir = $3; file = $4
-    } else if (bucket == "soundtrack" || bucket == "misc") {
+    } 
+    else if (bucket == "soundtrack" || bucket == "misc") 
+    {
         album_dir = $2; file = $3
         artist = (bucket == "soundtrack") ? "[Soundtrack]" : "[Compilation]"
-    } else if (bucket == "singles") {
-        if (NF >= 3) {
+    } 
+    else if (bucket == "singles") 
+    {
+        if (NF >= 3) 
+        {
             artist = $2; album_dir = "[Single]"; file = $3
-        } else {
+        } 
+        else 
+        {
             artist = "[Single]"; album_dir = "[Single]"; file = $2
         }
-    } else {
+    } 
+    else 
+    {
         artist = $2; album_dir = $3; file = $NF
     }
 
     # Parse "YYYY - Album" if present
-    if (match(album_dir, /^([0-9]{4}) - (.*)$/, a)) {
+    if (match(album_dir, /^([0-9]{4}) - (.*)$/, a)) 
+    {
         year = a[1]; album = a[2]
-    } else {
+    } 
+    else 
+    {
         album = album_dir
     }
 
     # Parse "1.01. Title.ext" or "01. Title.ext"
-    if (match(file, /^(([0-9]+\.)?[0-9]+)\. (.*)(\.[^.]+)$/, f)) {
+    if (match(file, /^(([0-9]+\.)?[0-9]+)\. (.*)(\.[^.]+)$/, f)) 
+    {
         num = f[1]; title = f[3]; ext = f[4]
-    } else if (match(file, /^(.*)(\.[^.]+)$/, f)) {
+    } 
+    else if (match(file, /^(.*)(\.[^.]+)$/, f)) 
+    {
         title = f[1]; ext = f[2]
-    } else {
+    } 
+    else 
+    {
         title = file
     }
 
     # For soundtracks/compilations: extract track artist from "Artist - Title"
-    if (bucket == "soundtrack" || bucket == "misc") {
-        if (match(title, /^(.+?) - (.*)$/, t)) {
+    if (bucket == "soundtrack" || bucket == "misc") 
+    {
+        if (match(title, /^(.+?) - (.*)$/, t)) 
+        {
             artist = t[1]
             title  = t[2]
-        } else {
+        } 
+        else 
+        {
             # Fallback if a specific track filename has no "Artist - " separator
             artist = (bucket == "soundtrack") ? "[OST]" : "[Various]"
         }
     }
 
-    if (show_num) {
+    if (show_num) 
+    {
         printf "%s%3d%s %s│%s ", C_IDX, idx, C_RESET, C_DIM, C_RESET
     }
 
