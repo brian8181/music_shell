@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 
+# FILE: 'm3u-clean.sh'
+# VERSION: '0.0.1'
+# FILE_DATE: 'Mon Dec 14 02:27:57 AM CST 2026'
+# INFO: convert back slashes to forward slashes and remove prefix 
+
 MUSIC_ROOT="${MUSIC_ROOT:-$HOME/music-lib}" # Point this to your actual music-lib root
 DRY_RUN=0
 

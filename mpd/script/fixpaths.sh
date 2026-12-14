@@ -1,5 +1,9 @@
-#!/bin/bash
-# @info just like fix4mpd.sh except adds # Strip Windows \r
+#!/usr/bin/env bash
+
+# FILE: 'fixpaths.sh'
+# VERSION: '0.0.1'
+# FILE_DATE: 'Mon Dec 14 02:27:57 AM CST 2026'
+# INFO: convert back slashes to forward slashes and remove prefix 
 
 file="$1"
 prefix="$2"
@@ -9,10 +13,10 @@ if [[ -z "$file" || -z "$prefix" ]]; then
     exit 1
 fi
 
-# Escape backslashes (and dots/brackets just in case) for sed
+# escape backslashes (and dots/brackets just in case) for sed
 escaped_prefix=$(printf '%s\n' "$prefix" | sed 's/[][\.*^$(){}?+|/]/\\&/g')
 
-# Strip Windows \r, remove prefix at start of line, and convert \ to /
+# strip Windows \r, remove prefix at start of line, and convert \ to /
 sed -e 's/\r$//' \
     -e "s|^${escaped_prefix}||" \
     -e 's|\\|/|g' \

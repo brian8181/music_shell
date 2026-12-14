@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 
+# FILE: 'm3u-query.sh'
+# VERSION: '0.0.1'
+# FILE_DATE: 'Mon Dec 14 02:27:57 AM CST 2026'
+# INFO: query return m3u format
 
 #m3q -n -p "SELECT file FROM cash ORDER BY RANDOM() LIMIT 25;"
 

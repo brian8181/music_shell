@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # FILE: 'color.sh'
 # VERSION: '0.0.1'
