@@ -49,7 +49,6 @@ touch "$PREFIX/.QUEUE"
 if [ ! -d "$PREFIX/cache" ]; then
     PRINT_INFO "make directory  \"${PREFIX}/cache\" ..."
     mkdir -v -p "$PREFIX/cache"
-    
     #touch "$PREFIX/config.txt"
 fi
 
@@ -62,6 +61,10 @@ fi
 
 PRINT_INFO "copy all to \"$HOME/bin\" ..."
 cp -v -f "${HOME}"/src/music_shell/script/*.sh "$HOME/bin/" > /dev/null
+PRINT_INFO "TMP -- install / use mpd versions ..." 
+PRINT_INFO "copy \"${HOME}/src/music_shell/mpd/script/*.sh\" to \"${HOME}/bin\" ..."
+# TMP -- install / use mpd versions
+cp -v -f "${HOME}"/src/music_shell/mpd/script/*.sh "$HOME/bin/" > /dev/null
 cp -v -f "${HOME}"/src/music_shell/utility/*.sh "$HOME/bin/" > /dev/null
 
 # create link
