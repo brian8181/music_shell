@@ -47,7 +47,9 @@ BEGIN {
     # Parse "YYYY - Album" if present
     if (match(album_dir, /^([0-9]{4}) - (.*)$/, a)) {
         year = a[1]; album = a[2]
-    } else {
+    } 
+    else
+    {
         album = album_dir
     }
 

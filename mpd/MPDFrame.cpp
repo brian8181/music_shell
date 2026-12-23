@@ -121,38 +121,152 @@
     #include "wx/generic/fontdlgg.h"
 #endif // USE_FONTDLG_GENERIC
 
+#include <wx/treectrl.h>
+#include <wx/splitter.h>
+#include <wx/stdpaths.h>
+#include <sqlite3.h>
+
+// 1. Custom item data to store the relative MPD path
+class MpdTreeItemData : public wxTreeItemData {
+public:
+    wxString mpdPath;
+    bool isDirectory;
+    bool childrenLoaded = false;
+
+    MpdTreeItemData(const wxString& path, bool isDir)
+        : mpdPath(path), isDirectory(isDir) {}
+};
+
 class MPDFrame : public wxFrame {
 public:
-    MPDFrame() : wxFrame(NULL, wxID_ANY, "Custom MPD Client", wxDefaultPosition, wxSize(400, 200)) {
-        // Simple UI Layout
-        wxPanel* panel = new wxPanel(this, wxID_ANY);
-        m_statusText = new wxTextCtrl(panel, wxID_ANY, "Connecting...", wxDefaultPosition, wxDefaultSize, wxTE_MULTILINE | wxTE_READONLY);
-        
-        wxBoxSizer* sizer = new wxBoxSizer(wxVERTICAL);
-        sizer->Add(m_statusText, 1, wxEXPAND | wxALL, 10);
-        panel->SetSizer(sizer);
+    MPDFrame() : wxFrame(NULL, wxID_ANY, "Custom MPD Client", wxDefaultPosition, wxSize(900, 600)) {
+        // Use a SplitterWindow to hold the TreeCtrl on the left and Status on the right
+        wxSplitterWindow* splitter = new wxSplitterWindow(this, wxID_ANY);
 
-        // Bind the background socket thread event to our handler
+        m_treeCtrl = new wxTreeCtrl(splitter, wxID_ANY, wxDefaultPosition, wxDefaultSize,
+                                    wxTR_DEFAULT_STYLE | wxTR_HIDE_ROOT);
+        m_statusText = new wxTextCtrl(splitter, wxID_ANY, "Connecting...",
+                                      wxDefaultPosition, wxDefaultSize, wxTE_MULTILINE | wxTE_READONLY);
+
+        splitter->SplitVertically(m_treeCtrl, m_statusText, 350);
+        splitter->SetMinimumPaneSize(150);
+
+        // Bind Tree Events
+        m_treeCtrl->Bind(wxEVT_TREE_ITEM_EXPANDING, &MPDFrame::OnTreeExpanding, this);
+        m_treeCtrl->Bind(wxEVT_TREE_ITEM_ACTIVATED, &MPDFrame::OnTreeActivated, this);
+
+        // Open ~/db/music.db in read-only mode
+        wxString dbPath = wxGetHomeDir() + "/db/music.db";
+        if (sqlite3_open_v2(dbPath.utf8_str(), &m_db, SQLITE_OPEN_READONLY, nullptr) == SQLITE_OK) {
+            wxTreeItemId rootId = m_treeCtrl->AddRoot("Music Library", -1, -1, new MpdTreeItemData("", true));
+            LoadDirectoryFromSqlite(rootId, "");
+        } else {
+            m_statusText->AppendText("\nError: Could not open ~/db/music.db");
+        }
+
+        // Bind your existing background socket thread event
         Bind(wxEVT_MPD_UPDATE, &MPDFrame::OnMPDUpdate, this);
 
-        // Launch our detached worker thread safely
         MPDWorkerThread* thread = new MPDWorkerThread(this);
         if (thread->Run() != wxTHREAD_NO_ERROR) {
             m_statusText->SetValue("Error: Could not spin up protocol thread.");
         }
     }
 
+    ~MPDFrame() {
+        if (m_db) {
+            sqlite3_close(m_db);
+        }
+    }
+
 private:
+    void LoadDirectoryFromSqlite(wxTreeItemId parentId, const wxString& dirPath) {
+        if (!m_db) return;
+
+        std::string prefix = dirPath.ToStdString();
+        if (!prefix.empty() && prefix.back() != '/') {
+            prefix += '/';
+        }
+        int prefixLen = static_cast<int>(prefix.length());
+
+        // Adjust table 'tracks' and column 'path' to match your schema
+        const char* sql = R"(
+            SELECT DISTINCT
+                CASE
+                    WHEN INSTR(SUBSTR(path, ?2 + 1), '/') > 0
+                    THEN SUBSTR(SUBSTR(path, ?2 + 1), 1, INSTR(SUBSTR(path, ?2 + 1), '/') - 1)
+                    ELSE SUBSTR(path, ?2 + 1)
+                END AS name,
+                CASE
+                    WHEN INSTR(SUBSTR(path, ?2 + 1), '/') > 0 THEN 1
+                    ELSE 0
+                END AS is_dir
+            FROM tracks
+            WHERE SUBSTR(path, 1, ?2) = ?1
+              AND LENGTH(path) > ?2
+            ORDER BY is_dir DESC, name ASC;
+        )";
+
+        sqlite3_stmt* stmt = nullptr;
+        if (sqlite3_prepare_v2(m_db, sql, -1, &stmt, nullptr) != SQLITE_OK) {
+            m_statusText->AppendText("\nSQLite Error: " + wxString::FromUTF8(sqlite3_errmsg(m_db)));
+            return;
+        }
+
+        sqlite3_bind_text(stmt, 1, prefix.c_str(), -1, SQLITE_TRANSIENT);
+        sqlite3_bind_int(stmt, 2, prefixLen);
+
+        while (sqlite3_step(stmt) == SQLITE_ROW) {
+            const char* nameUtf8 = reinterpret_cast<const char*>(sqlite3_column_text(stmt, 0));
+            bool isDir = sqlite3_column_int(stmt, 1) == 1;
+
+            wxString label = wxString::FromUTF8(nameUtf8);
+            wxString fullMpdPath = wxString::FromUTF8(prefix) + label;
+
+            wxTreeItemId itemId = m_treeCtrl->AppendItem(
+                parentId, label, -1, -1, new MpdTreeItemData(fullMpdPath, isDir)
+            );
+
+            if (isDir) {
+                m_treeCtrl->AppendItem(itemId, "Loading...");
+            }
+        }
+
+        sqlite3_finalize(stmt);
+    }
+
+    void OnTreeExpanding(wxTreeEvent& event) {
+        wxTreeItemId itemId = event.GetItem();
+        auto* data = dynamic_cast<MpdTreeItemData*>(m_treeCtrl->GetItemData(itemId));
+
+        if (data && data->isDirectory && !data->childrenLoaded) {
+            m_treeCtrl->Freeze();
+            m_treeCtrl->DeleteChildren(itemId);
+            LoadDirectoryFromSqlite(itemId, data->mpdPath);
+            data->childrenLoaded = true;
+            m_treeCtrl->Thaw();
+        }
+    }
+
+    void OnTreeActivated(wxTreeEvent& event) {
+        wxTreeItemId itemId = event.GetItem();
+        auto* data = dynamic_cast<MpdTreeItemData*>(m_treeCtrl->GetItemData(itemId));
+
+        if (data) {
+            // Send this path to your MPD worker thread / socket
+            // e.g., SendMPDCommand("add \"" + data->mpdPath + "\"\nplay\n");
+            m_statusText->SetValue("Selected MPD Path: " + data->mpdPath);
+        }
+    }
+
     void OnMPDUpdate(wxThreadEvent& event) {
-        // Raw MPD payload arrives completely thread-safe here
         wxString rawPayload = event.GetString();
-        
-        // For a full GUI, you'll parse individual lines (e.g., checking "state: play")
-        // For now, let's print the direct dump into our text window
         m_statusText->SetValue(rawPayload);
     }
 
-    wxTextCtrl* m_statusText;
+    wxTreeCtrl* m_treeCtrl = nullptr;
+    wxTextCtrl* m_statusText = nullptr;
+    sqlite3* m_db = nullptr;
 };
 
 // Standard application initialization boilerplate

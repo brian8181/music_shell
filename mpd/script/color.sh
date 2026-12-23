@@ -60,14 +60,12 @@ export FMT_BG_LIGHT_BLUE='\x1B[104m'
 export FMT_BG_LIGHT_MAGENTA='\x1B[105m'
 export FMT_BG_LIGHT_CYAN='\x1B[106m'
 
-
 function Print2
 {
     COLOR=""$1""
     TEXT="$2"
     echo ${COLOR}"${TEXT}"${FMT_RESET}
 }
-
 
 function Print
 {
@@ -177,12 +175,12 @@ function PrintLightBlue
 
 function PrintYellow
 {
-    Print $FMT_FG_YELLOW
+    Print $FMT_FG_YELLOW "$1"
 }
 
 function PrintLightYellow
 {
-    Print $FMT_FG_YELLOW
+    Print $FMT_FG_YELLOW "$1"
 }
 
 function PrintCyan

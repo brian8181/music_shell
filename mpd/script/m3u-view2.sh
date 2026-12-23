@@ -103,7 +103,7 @@ BEGIN {
         printf "%s%3d%s %s│%s ", C_IDX, idx, C_RESET, C_DIM, C_RESET
     }
 
-    printf "%s%-5s%s  %s%-18.18s%s  %s%s%s %s%-28.28s%s  %s%s%s%s\n",
+        printf "%s%-5s%s  %s%-27.27s%s  %s%s%s %s%-56.56s%s  %s%s%s%s\n",
         C_NUM, num, C_RESET,
         C_ARTIST, artist, C_RESET,
         C_YEAR, year, C_RESET,

@@ -2,9 +2,8 @@
 
 # FILE: 'm3u-view.sh'
 # VERSION: '0.0.1'
-# FILE_DATE: 'Mon Dec 14 02:27:57 AM CST 2026'
-# INFO: convert back slashes to forward slashes and remove prefix 
-
+# FILE_DATE: 'Sun Dec 20 09:12:51 AM CST 2026'
+# INFO: return m3u format
 
 SHOW_NUM=0
 while getopts "n" opt; do
@@ -16,7 +15,8 @@ done
 shift $((OPTIND - 1))
 
 gawk -v show_num="$SHOW_NUM" '
-BEGIN {
+BEGIN 
+{
     FS = "/"
     C_IDX    = "\033[1;38;2;247;118;142m"
     C_DIM    = "\033[38;2;92;99;112m"
@@ -29,7 +29,6 @@ BEGIN {
 }
 
 /^[[:space:]]*$/ || /^#/ { next }
-
 {
     idx++
     bucket = $1
@@ -102,7 +101,7 @@ BEGIN {
         printf "%s%3d%s %s│%s ", C_IDX, idx, C_RESET, C_DIM, C_RESET
     }
 
-    printf "%s%-5s%s  %s%-18.18s%s  %s%s%s %s%-28.28s%s  %s%s%s%s\n",
+    printf "%s%-5s%s  %s%-27.27s%s  %s%s%s %s%-53.53s%s  %s%s%s%s\n",
         C_NUM, num, C_RESET,
         C_ARTIST, artist, C_RESET,
         C_YEAR, year, C_RESET,
