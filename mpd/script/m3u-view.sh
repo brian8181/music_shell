@@ -2,7 +2,7 @@
 
 # FILE: 'm3u-view.sh'
 # VERSION: '0.0.1'
-# FILE_DATE: 'Sun Dec 20 09:12:51 AM CST 2026'
+# FILE_DATE: 'Mon Dec 14 02:27:57 AM CST 2026'
 # INFO: return m3u format
 
 SHOW_NUM=0
@@ -15,8 +15,7 @@ done
 shift $((OPTIND - 1))
 
 gawk -v show_num="$SHOW_NUM" '
-BEGIN 
-{
+BEGIN {
     FS = "/"
     C_IDX    = "\033[1;38;2;247;118;142m"
     C_DIM    = "\033[38;2;92;99;112m"
