@@ -62,9 +62,9 @@ fi
 PRINT_INFO "copy all to \"$HOME/bin\" ..."
 cp -v -f "${HOME}"/src/music_shell/script/*.sh "$HOME/bin/" > /dev/null
 PRINT_INFO "TMP -- install / use mpd versions ..." 
-PRINT_INFO "copy \"${HOME}/src/music_shell/mpd/script/*.sh\" to \"${HOME}/bin\" ..."
+PRINT_INFO "copy \"${HOME}/src/music_shell/mpd/script/*.{sh,awk}\" to \"${HOME}/bin\" ..."
 # TMP -- install / use mpd versions
-cp -v -f "${HOME}"/src/music_shell/mpd/script/*.sh "$HOME/bin/" > /dev/null
+cp -v -f "${HOME}"/src/music_shell/mpd/script/*.{sh,awk} "$HOME/bin/" > /dev/null
 cp -v -f "${HOME}"/src/music_shell/mpd/script/*.awk "$HOME/bin/" > /dev/null
 cp -v -f "${HOME}"/src/music_shell/utility/*.sh "$HOME/bin/" > /dev/null
 
