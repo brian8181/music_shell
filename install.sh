@@ -1,4 +1,6 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
+
 FILE='install.sh'
 VERSION='0.0.1'
 FILE_DATE='Wed 14 Aug 2024 11:21:46 PM CDT'
